@@ -20,27 +20,6 @@ o sistema simula uma biblioteca, permitindo inserir, buscar, atualizar e deletar
 * [pymongo](https://pymongo.readthedocs.io/en/stable/)
 * [mongodb](https://www.mongodb.com/)
 
----
-
-## 🚀 como executar
-
-1. certifique-se de que o **mongodb** esteja rodando localmente na porta padrão (`localhost:27017`).
-2. clone este repositório:
-
-   ```bash
-   git clone https://github.com/gutoxcx/crud-mongodb-python.git
-   cd crud-mongodb-python
-   ```
-3. instale as dependências:
-
-   ```bash
-   pip install pymongo
-   ```
-4. execute o programa:
-
-   ```bash
-   python app.py
-   ```
 
 ---
 
